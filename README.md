@@ -15,5 +15,3 @@ Before IT I worked as an SEO content writer, a media buyer and ran my own clothi
 ## Contact
 
 Email: Ahmmedsamirea@gmail.com
-
-LinkedIn: https://www.linkedin.com/in/ahmed-samir-4b9a982a6
